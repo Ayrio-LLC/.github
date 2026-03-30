@@ -26,9 +26,9 @@ A Kubernetes cost optimization suite that identifies systemic waste in EKS/GKE e
 ## 🏛 The Digital Archivist
 We believe that in a messy world, integrity is the ultimate competitive advantage. Our tools are designed for **Architects**, not just administrators.
 
-- **[Website](https://ayrio.io)**
+- **[Website](https://ayrio.net)**
 - **[LinkedIn](https://www.linkedin.com/company/ayrio)**
-- **[Contact](mailto:hello@ayrio.io)**
+- **[Contact](mailto:hello@ayrio.net)**
 
 ---
 *Inspired by Herodotus. Engineered by Ayrio.*
